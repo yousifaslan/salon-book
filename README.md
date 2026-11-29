@@ -80,5 +80,13 @@ Lina Kaya 2026-12-03 Haircut
 | An id that doesn't exist | "No client with this id." |
 | Damaged `salon.db` file | "Database error: file is not a database" (no crash) |
 
+
+## Troubleshooting
+| Message | What to do |
+|---|---|
+| `TypeError: 'autocommit' is an invalid keyword` | Your Python is older than 3.12. Install Python 3.12 or newer |
+| `Database error: file is not a database` | `salon.db` is damaged. Delete it to start again |
+| `This phone number is already saved.` | Use `list` to find that client's id |
+| `No client with this id.` | Use `list` to see the right id |
 ## Team
 See the `contributions/` folder.
