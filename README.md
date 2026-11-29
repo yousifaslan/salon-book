@@ -23,11 +23,13 @@ phone  (UNIQUE)                  service
 - One client can have **many** bookings (one-to-many).
 - `client_id` is a **FOREIGN KEY**: a booking must belong to a real client.
 - `phone` is **UNIQUE**: the same number can't be saved twice.
+
 ## Why SQLite?
-- The data is saved in one file (salon.db), so it stays after the program closes.
-- No server to install: sqlite3 is part of Python.
+- The data is saved in one file (`salon.db`), so it stays after the program closes.
+- No server to install: `sqlite3` is part of Python.
 - It is the right size for one salon computer.
-- ## Project structure
+
+## Project structure
 ```
 salon-book/
 ├── salon.py          # The whole app: tables, CRUD functions, bookings, input checks, command line
@@ -62,14 +64,16 @@ python salon.py update --id 2 --name "Omar D." --phone 05550000003
 python salon.py delete --id 2
 python salon.py add --name "x'); DROP TABLE clients;--" --phone 05559998888   # saved as normal text
 ```
-## Example session
 
+## Example session
+```
 $ python salon.py add --name "Lina Kaya" --phone 05550000001
 Added Lina Kaya.
 $ python salon.py book --id 1 --service Haircut --date 2026-12-03
 Booked Lina Kaya: Haircut on 2026-12-03.
 $ python salon.py history --id 1
 Lina Kaya 2026-12-03 Haircut
+```
 
 ## Robustness
 | Bad input | What happens |
@@ -82,7 +86,6 @@ Lina Kaya 2026-12-03 Haircut
 | Same phone twice | "This phone number is already saved." |
 | An id that doesn't exist | "No client with this id." |
 | Damaged `salon.db` file | "Database error: file is not a database" (no crash) |
-
 
 ## Troubleshooting
 | Message | What to do |
