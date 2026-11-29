@@ -91,5 +91,10 @@ Lina Kaya 2026-12-03 Haircut
 | `Database error: file is not a database` | `salon.db` is damaged. Delete it to start again |
 | `This phone number is already saved.` | Use `list` to find that client's id |
 | `No client with this id.` | Use `list` to see the right id |
+
+## Limitations and next steps
+- SQLite is one file on one computer. A salon with several branches would need a server database such as PostgreSQL.
+- Next steps: search clients by name, and a total of what each client has spent.
+
 ## Team
 See the `contributions/` folder.
