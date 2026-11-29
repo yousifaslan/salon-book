@@ -59,6 +59,14 @@ python salon.py update --id 2 --name "Omar D." --phone 05550000003
 python salon.py delete --id 2
 python salon.py add --name "x'); DROP TABLE clients;--" --phone 05559998888   # saved as normal text
 ```
+## Example session
+
+$ python salon.py add --name "Lina Kaya" --phone 05550000001
+Added Lina Kaya.
+$ python salon.py book --id 1 --service Haircut --date 2026-12-03
+Booked Lina Kaya: Haircut on 2026-12-03.
+$ python salon.py history --id 1
+Lina Kaya 2026-12-03 Haircut
 
 ## Robustness
 | Bad input | What happens |
