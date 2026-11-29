@@ -23,8 +23,11 @@ phone  (UNIQUE)                  service
 - One client can have **many** bookings (one-to-many).
 - `client_id` is a **FOREIGN KEY**: a booking must belong to a real client.
 - `phone` is **UNIQUE**: the same number can't be saved twice.
-
-## Project structure
+## Why SQLite?
+- The data is saved in one file (salon.db), so it stays after the program closes.
+- No server to install: sqlite3 is part of Python.
+- It is the right size for one salon computer.
+- ## Project structure
 ```
 salon-book/
 ├── salon.py          # The whole app: tables, CRUD functions, bookings, input checks, command line
