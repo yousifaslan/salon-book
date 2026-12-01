@@ -1,10 +1,10 @@
 # Nour Alkhofash · 2509115135 · @nouralkhuffash
 
 ## My role
-Made the presentation slides together with Mais.
+Made the presentation slides together with Saleh.
 
 ## What I contributed
-- The presentation (PPTX): slide design and layout, together with Mais.
+- The presentation (PPTX): slide design and layout, together with Saleh.
 - README.md: added the "Example session" section.
 
 ## Commits
