@@ -1,10 +1,10 @@
 # Saleh Almasaadi · 2409115323 · @salehv1
 
 ## My role
-Presented the project and the live demo.
+Made the presentation slides together with Nour.
 
 ## What I contributed
-- Presented the slides and ran the live demo in class.
+- The presentation (PPTX): slide content, together with Nour.
 - `README.md`: added the "Limitations and next steps" section.
 
 ## Commits
