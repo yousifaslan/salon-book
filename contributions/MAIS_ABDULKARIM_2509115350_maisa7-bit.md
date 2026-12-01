@@ -1,10 +1,10 @@
 # Mais Abdulkarim · 2509115350 · @maisa7-bit
 
 ## My role
-Made the presentation slides together with Nour.
+Presented the project and the live demo.
 
 ## What I contributed
-- The presentation (PPTX): slide content, together with Nour.
+- Presented the slides and ran the live demo in class.
 - README.md: added the "Why SQLite?" section.
 
 ## Commits
